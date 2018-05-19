@@ -5,4 +5,4 @@ The goal of this tools is to offer a basic organizers for RDP connexion and ssh 
 And for me it's an exploration on Python languages.
 
 Preview: 
-![](https://drive.google.com/file/d/1W-8FJWzcqx8BrP5hhOprrpPNZcdLeMjo/view?usp=sharing
+![](3.ca-central-1.amazonaws.com/gperreau-ca-central-1/Project/RemoteConnexionOrganizers/pictures/exemple.png)
